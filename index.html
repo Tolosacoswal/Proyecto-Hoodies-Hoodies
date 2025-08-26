@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda de Ropa Online</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <h1>🛍️ Tienda de Ropa</h1>
+    <div class="header-actions">
+      <input id="search" type="search" placeholder="Buscar producto..." aria-label="Buscar producto" />
+      <select id="categoryFilter" aria-label="Filtrar por categoría">
+        <option value="todas">Todas las categorías</option>
+        <option value="camisetas">Hoodies</option>
+        <option value="pantalones">Pantalones</option>
+        <option value="chaquetas">Chaquetas</option>
+        <option value="vestidos">Vestidos</option>
+      </select>
+      <button id="openCartBtn" class="cart-button" aria-controls="cartPanel">
+        🛒 <span id="cart-count">0</span> | <span id="cart-total">$0</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="product-list" class="grid" aria-live="polite"></section>
+  </main>
+
+  <aside id="cartPanel" class="cart-panel" aria-hidden="true" aria-label="Carrito de compras">
+    <div class="cart-header">
+      <h2>Carrito</h2>
+      <button id="closeCartBtn" class="icon-btn" aria-label="Cerrar carrito">✖</button>
+    </div>
+    <ul id="cartItems" class="cart-items"></ul>
+    <div class="cart-footer">
+      <div class="cart-summary">
+        <span>Total:</span>
+        <strong id="cartTotalBottom">$0</strong>
+      </div>
+      <div class="cart-actions">
+        <button id="clearCartBtn" class="secondary">Vaciar carrito</button>
+        <button id="checkoutBtn" class="primary">Finalizar compra</button>
+      </div>
+    </div>
+  </aside>
+
+  <div id="backdrop" class="backdrop" hidden></div>
+
+  <footer class="footer">
+    <p>© 2025 Tienda de Ropa Online · Hoodies & Hoodies</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
